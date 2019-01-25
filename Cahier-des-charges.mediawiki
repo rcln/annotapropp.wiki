@@ -38,20 +38,22 @@ Pour le développement de notre système, nous disposons d’une architecture ex
 ====1. Planification====
 Une première analyse du projet nous a permis de définir une suite d’étapes à suivre pour sa réalisation. 
 
-➢ Spécifications 
+ ➢ Spécifications 
 Durant cette étape, nous allons définir clairement ce qui doit être réalisé pour atteindre chaque objectif du projet. 
 
-➢ Conception 
+ ➢ Conception 
 Cette phase permettra de faire le choix entre les différentes solutions techniques tout en respectant les contraintes du projet.
 
-➢ Programmation 
-Écriture du code des différents modules et leurs fonctionnalités 
-➢ Tests unitaires 
+ ➢ Programmation 
+Ecriture du code des différents modules et leurs fonctionnalités. 
+
+ ➢ Tests unitaires 
 Cette étape se chevauche avec l'étape de programmation, les tests unitaires devront être effectués pendant le développement pour s'assurer du bon fonctionnement de chaque module de l'application. 
 
-➢ Intégration 
+ ➢ Intégration 
 Regroupement de l'ensemble des modules après leur validation par chaque développeur des composants qu'il a réalisés. 
-➢ Test global 
+
+ ➢ Test global 
 Cette partie permet de s'assurer que toutes les fonctionnalités de l'application sont valides, après l'intégration. 
 Le diagramme ci-dessous illustre pour chaque étape du déroulement du projet, les dates de début et de fin ainsi que la durée de chaque phase.
  
@@ -60,12 +62,12 @@ IMAGE A AJOUTER
 ====2. Ressources====
 Pour finir, nous allons décrire l'ensemble des ressources mises à disposition pour la réalisation du projet. 
 
-➢ Ressources humaines 
+ ➢ Ressources humaines 
 Le projet sera réalisé par un groupe de sept étudiants. Il est nécessaire d'évaluer la charge de travail que chaque membre qui sera en mesure de fournir, notamment pour les tâches qui nécessitent une répartition : programmation et tests unitaires. On estime la charge de travail personnel qui devra être consacrée à la conception, au développement et aux tests unitaires à environ 80 heures pour chaque membre du groupe. 
 
-➢ Ressources matérielles 
+ ➢ Ressources matérielles 
 Le projet sera réalisé par un groupe de sept étudiants. Il est nécessaire d'évaluer la charge de travail que chaque membre qui sera en mesure de fournir, notamment pour les tâches qui nécessitent une répartition : programmation et tests unitaires. On estime la  charge de travail personnel qui devra être consacrée à la conception, au développement et aux tests unitaires à environ 80 heures pour chaque membre du groupe. 
 
-➢ Ressources matérielles 
+ ➢ Ressources matérielles 
 L'application sera basée sur l'architecture fournie par Mr Jorge Garcia Flores qui est l'encadrant de ce projet. Cette architecture a une structure arborescente, ce qui nous permettra de séparer la partie métier (traitement de données) de l'interface de notre système. 
 
