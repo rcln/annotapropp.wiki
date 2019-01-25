@@ -51,9 +51,7 @@ Cette étape se chevauche avec l'étape de programmation, les tests unitaires de
 
 ➢ Intégration 
 Regroupement de l'ensemble des modules après leur validation par chaque développeur des composants qu'il a réalisés. 
-
 ➢ Test global 
- 
 Cette partie permet de s'assurer que toutes les fonctionnalités de l'application sont valides, après l'intégration. 
 Le diagramme ci-dessous illustre pour chaque étape du déroulement du projet, les dates de début et de fin ainsi que la durée de chaque phase.
  
@@ -66,7 +64,7 @@ Pour finir, nous allons décrire l'ensemble des ressources mises à disposition 
 Le projet sera réalisé par un groupe de sept étudiants. Il est nécessaire d'évaluer la charge de travail que chaque membre qui sera en mesure de fournir, notamment pour les tâches qui nécessitent une répartition : programmation et tests unitaires. On estime la charge de travail personnel qui devra être consacrée à la conception, au développement et aux tests unitaires à environ 80 heures pour chaque membre du groupe. 
 
 ➢ Ressources matérielles 
-Le projet sera réalisé par un groupe de sept étudiants. Il est nécessaire d'évaluer la charge de travail que chaque membre qui sera en mesure de fournir, notamment pour les tâches qui nécessitent une répartition : programmation et tests unitaires. On estime la charge de travail personnel qui devra être consacrée à la conception, au développement et aux tests unitaires à environ 80 heures pour chaque membre du groupe. 
+Le projet sera réalisé par un groupe de sept étudiants. Il est nécessaire d'évaluer la charge de travail que chaque membre qui sera en mesure de fournir, notamment pour les tâches qui nécessitent une répartition : programmation et tests unitaires. On estime la  charge de travail personnel qui devra être consacrée à la conception, au développement et aux tests unitaires à environ 80 heures pour chaque membre du groupe. 
 
 ➢ Ressources matérielles 
 L'application sera basée sur l'architecture fournie par Mr Jorge Garcia Flores qui est l'encadrant de ce projet. Cette architecture a une structure arborescente, ce qui nous permettra de séparer la partie métier (traitement de données) de l'interface de notre système. 
