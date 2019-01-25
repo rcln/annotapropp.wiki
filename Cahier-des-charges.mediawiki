@@ -1,0 +1,58 @@
+===I. Introduction===
+
+Le projet anotapropp est un système qui sera développé dans le cadre de notre projet. Le système sera mis à la portée de tous (non informaticien). Il permettra aux utilisateurs d’annoter leur texte de manière aisée grâce à sa fonction principale qui consiste à récupérer un texte que l’utilisateur aura saisi  et annoter à l’aide des catégories de Vladimir Propp proposées par le système. Ce document décrit le contexte général, les besoins fonctionnels et les objectifs du projet. Un premier découpage des étapes nécessaires à la réalisation d’un tel projet donne lieu dans ce document à un planning prévisionnel. Ce document a pour finalités de définir le projet de manière simple et détaillée et de définir les objectifs qui devront répondre à une future spécification technique.  
+
+===II. Description du projet===
+====1. Objectifs du projet==== 
+Ce projet a pour objectif d’annoter un texte c’est-à-dire le système devra permettre à l’utilisateur de saisir son texte et de l’annoter manuellement à l’aide des catégories de Vladimir Propp. Si le temps nous le permet, nous essayerons d’améliorer notre système garce à l’intelligence artificielle afin que l’annotation des textes puissent se faire de manière automatique. 
+
+=====a. Besoins relatifs à l’interface utilisateur===== 
+Les fonctionnalités attendues de l’application sont les suivantes : 
+*Importer des textes 
+*S’inscrire 
+*S’authentifier 
+*Un onglet FAQ dans lequel sera décrit le fonctionnement du système 
+*visualiser les textes déjà annotés 
+*enregistrer les textes annotés 
+*un champ permettant à l’utilisateur de pouvoir annoter choisir les catégories correspondant à l’annotation 
+*une barre de recherche permettant à l’utilisateur de rechercher des mots 
+*un pied de page avec les auteurs du projet et la mention légale 
+=====b. Besoins relatifs au serveur (base de données)===== 
+
+*stocker les textes entrés sur la base de données MySql 
+*récupérer les informations à partir de la base de données 
+*supprimer des données de la base de données
+*mettre à jour des informations. 
+===III. Contraintes du projet===
+ ➢Contraintes en terme de délai 
+À partir de la livraison du cahier de charge, nous disposons d’environ trois mois pour la réalisation du projet. Le délai semble court pour le projet dédié à 
+l’annotation de texte dans sa globalité, mais il reste quand même suffisant pour se concentrer sur le nécessaire pour sa réalisation. 
+
+ ➢ Contraintes de sécurité 
+La gestion de la sécurité est la principale contrainte de notre système. L’application doit posséder une gestion de privilèges et de niveau d’accès pour les différents types d’utilisateurs (utilisateurs, administrateurs…). Selon leur statut, le contenu des pages varie et l’accès aux informations avec un statut supérieur est interdit.
+
+➢ Contraintes techniques 
+ Pour le développement de notre système, nous disposons d’une architecture existante sur laquelle nous devrons baser notre application. La structure de notre système doit être extensible pour la mettre en place facilement sur un hébergeur. Déplus le développement devra suivre toutes les normes techniques pour une meilleure performance, maintenance et facilité de mise à jour. 
+
+===IV.Déroulement du projet===
+====1. Planification====
+ Une première analyse du projet nous a permis de définir une suite d’étapes à suivre pour sa réalisation. 
+
+➢ Spécifications 
+Durant cette étape, nous allons définir clairement ce qui doit être réalisé pour atteindre chaque objectif du projet. 
+
+➢ Conception 
+Cette phase permettra de faire le choix entre les différentes solutions techniques tout en respectant les contraintes du projet.
+
+➢ Programmation 
+Écriture du code des différents modules et leurs fonctionnalités 
+➢ Tests unitaires 
+Cette étape se chevauche avec l'étape de programmation, les tests unitaires devront être effectués pendant le développement pour s'assurer du bon fonctionnement de chaque module de l'application. 
+
+➢ Intégration 
+Regroupement de l'ensemble des modules après leur validation par chaque développeur des composants qu'il a réalisés. 
+
+➢ Test global  
+Cette partie permet de s'assurer que toutes les fonctionnalités de l'application sont valides, après l'intégration. 
+Le diagramme ci-dessous illustre pour chaque étape du déroulement du projet, les dates de début et de fin ainsi que la durée de chaque phase. 
+IMAGE
