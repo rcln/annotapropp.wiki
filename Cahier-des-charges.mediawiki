@@ -52,10 +52,13 @@ Cette étape se chevauche avec l'étape de programmation, les tests unitaires de
 ➢ Intégration 
 Regroupement de l'ensemble des modules après leur validation par chaque développeur des composants qu'il a réalisés. 
 
-➢ Test global  
+➢ Test global 
+ 
 Cette partie permet de s'assurer que toutes les fonctionnalités de l'application sont valides, après l'intégration. 
-Le diagramme ci-dessous illustre pour chaque étape du déroulement du projet, les dates de début et de fin ainsi que la durée de chaque phase. 
+Le diagramme ci-dessous illustre pour chaque étape du déroulement du projet, les dates de début et de fin ainsi que la durée de chaque phase.
+ 
 IMAGE A AJOUTER
+
 ====2. Ressources====
 Pour finir, nous allons décrire l'ensemble des ressources mises à disposition pour la réalisation du projet. 
 
