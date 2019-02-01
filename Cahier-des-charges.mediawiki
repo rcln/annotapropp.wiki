@@ -8,21 +8,21 @@ Ce projet a pour objectif d’annoter un texte c’est-à-dire le système devra
 
 =====a. Besoins relatifs à l’interface utilisateur===== 
 Les fonctionnalités attendues de l’application sont les suivantes : 
-*Importer des textes 
-*S’inscrire 
-*S’authentifier 
-*Un onglet FAQ dans lequel sera décrit le fonctionnement du système 
-*visualiser les textes déjà annotés 
-*enregistrer les textes annotés 
-*un champ permettant à l’utilisateur de pouvoir annoter choisir les catégories correspondant à l’annotation 
-*une barre de recherche permettant à l’utilisateur de rechercher des mots 
-*un pied de page avec les auteurs du projet et la mention légale 
+1-Importer des textes 
+2-S’inscrire 
+3-S’authentifier 
+4-Un onglet FAQ dans lequel sera décrit le fonctionnement du système 
+5-visualiser les textes déjà annotés 
+6-enregistrer les textes annotés 
+7-un champ permettant à l’utilisateur de pouvoir annoter choisir les catégories correspondant à l’annotation 
+8-une barre de recherche permettant à l’utilisateur de rechercher des mots 
+9-un pied de page avec les auteurs du projet et la mention légale 
 =====b. Besoins relatifs au serveur (base de données)===== 
 
-*stocker les textes entrés sur la base de données MySql 
-*récupérer les informations à partir de la base de données 
-*supprimer des données de la base de données
-*mettre à jour des informations. 
+1-stocker les textes entrés sur la base de données MySql 
+2-récupérer les informations à partir de la base de données 
+3-supprimer des données de la base de données
+4-mettre à jour des informations. 
 ===III. Contraintes du projet===
  ➢Contraintes en terme de délai 
 À partir de la livraison du cahier de charge, nous disposons d’environ trois mois pour la réalisation du projet. Le délai semble court pour le projet dédié à 
