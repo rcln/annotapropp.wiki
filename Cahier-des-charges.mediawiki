@@ -92,7 +92,9 @@ L'application sera basée sur l'architecture fournie par Mr Jorge Garcia Flores 
 Remarque:
 
 Contrairement au cahier de charges définit initialement et compte tenu des besoins du client, nous avons intégré deux nouveaux besoins:
+
 -création de corpus lié aux besoins relatifs à l'interface utilisateur et
+
 -la mise en place système lié aux besoins relatifs au serveur.
 
 
