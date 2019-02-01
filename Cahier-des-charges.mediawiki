@@ -65,8 +65,6 @@ Pour finir, nous allons décrire l'ensemble des ressources mises à disposition 
  ➢ Ressources humaines 
 Le projet sera réalisé par un groupe de sept étudiants. Il est nécessaire d'évaluer la charge de travail que chaque membre qui sera en mesure de fournir, notamment pour les tâches qui nécessitent une répartition : programmation et tests unitaires. On estime la charge de travail personnel qui devra être consacrée à la conception, au développement et aux tests unitaires à environ 80 heures pour chaque membre du groupe. 
 
- ➢ Ressources matérielles 
-Le projet sera réalisé par un groupe de sept étudiants. Il est nécessaire d'évaluer la charge de travail que chaque membre qui sera en mesure de fournir, notamment pour les tâches qui nécessitent une répartition : programmation et tests unitaires. On estime la  charge de travail personnel qui devra être consacrée à la conception, au développement et aux tests unitaires à environ 80 heures pour chaque membre du groupe. 
 
  ➢ Ressources matérielles 
 L'application sera basée sur l'architecture fournie par Mr Jorge Garcia Flores qui est l'encadrant de ce projet. Cette architecture a une structure arborescente, ce qui nous permettra de séparer la partie métier (traitement de données) de l'interface de notre système. 
