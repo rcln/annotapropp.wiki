@@ -83,3 +83,7 @@ Le projet sera réalisé par un groupe de sept étudiants. Il est nécessaire d'
  ➢ Ressources matérielles 
 L'application sera basée sur l'architecture fournie par Mr Jorge Garcia Flores qui est l'encadrant de ce projet. Cette architecture a une structure arborescente, ce qui nous permettra de séparer la partie métier (traitement de données) de l'interface de notre système. 
 
+Remarque:
+
+
+
