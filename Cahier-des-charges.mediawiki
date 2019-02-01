@@ -25,7 +25,11 @@ Les fonctionnalités attendues de l’application sont les suivantes :
 
 8-une barre de recherche permettant à l’utilisateur de rechercher des mots 
 
-9-un pied de page avec les auteurs du projet et la mention légale 
+9-un pied de page avec les auteurs du projet et la mention légale
+
+10-un champ 'créer corpus' permettant de regrouper un ensemble de texte ayant une vision commune:l'annotation 
+
+
 
 =====b. Besoins relatifs au serveur (base de données)===== 
 
@@ -36,6 +40,8 @@ Les fonctionnalités attendues de l’application sont les suivantes :
 3-supprimer des données de la base de données
 
 4-mettre à jour des informations. 
+
+5-mettre en place un système de traitement automatique des langues(TAL) qui va interagir avec notre serveur et permettre l'annotation automatique des textes.
 
 ===III. Contraintes du projet===
  ➢Contraintes en terme de délai 
@@ -84,6 +90,10 @@ Le projet sera réalisé par un groupe de sept étudiants. Il est nécessaire d'
 L'application sera basée sur l'architecture fournie par Mr Jorge Garcia Flores qui est l'encadrant de ce projet. Cette architecture a une structure arborescente, ce qui nous permettra de séparer la partie métier (traitement de données) de l'interface de notre système. 
 
 Remarque:
+
+Contrairement au cahier de charges définit initialement et compte tenu des besoins du client, nous avons intégré deux nouveaux besoins:
+-création de corpus lié aux besoins relatifs à l'interface utilisateur et
+-la mise en place système lié aux besoins relatifs au serveur.
 
 
 
