@@ -3,26 +3,26 @@
  > Intention in Context
 L'utilisateur veut s'inscrire sur le site pour accéder aux fonctionnalités.
 
-====> Primary actor==== 
+ > Primary actor
 Annotateur
 
-====> Pre condition====
+ > Pre condition
 Connexion internet
 
-====> Scenario principal====
-1. Entrer ses données
-2. Choisir son mot de passe
-3. Cliquer sur le bouton valider
+ > Scenario principal
+1-Entrer ses données.
+2-Choisir son mot de passe.
+3-Cliquer sur le bouton valider.
 
-====> Extensions====
-2a. Système ne valide pas par manque d'un ou plusieurs champs non remplies
-2a.1. Système affiche "Pas valide. Remplissez tous les champs."
+ > Extensions
+2a-Système ne valide pas par manque d'un ou plusieurs champs non remplies
+2a)1-Système affiche "Pas valide. Remplissez tous les champs."
 
-====> Minimum guarantees====
+ > Minimum guarantees
 Les personnes qui ont accès à l'authentification sont inscrites.
 
-====> Success guarantees====
+ > Success guarantees
 L'utilisateur a accès à l'authentification.
 
-====> Trigger====
+ > Trigger
 L'annotateur demande la validation de l'inscription.
