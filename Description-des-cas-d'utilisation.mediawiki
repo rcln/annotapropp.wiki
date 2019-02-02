@@ -153,3 +153,20 @@ Le texte annoté est enregistré par l'annotateur.
 
  > Trigger
 L'annotateur demande l'enregistrement.
+
+===Annoter automatique===
+ > Intention in Context
+
+ > Primary actor
+
+ > Pre condition
+
+ > Scenario principal
+
+ > Extensions
+
+ > Minimum guarantees
+
+ > Success guarantees
+
+ > Trigger
