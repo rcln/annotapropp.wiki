@@ -3,5 +3,5 @@
 ====> Intention in Context====
 L'utilisateur veut s'inscrire sur le site pour accéder aux fonctionnalités.
 
-====> Primary actor==== : 
+====> Primary actor==== 
 Sponsor
