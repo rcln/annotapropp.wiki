@@ -31,3 +31,36 @@ L'utilisateur a accès à l'authentification.
 
  > Trigger
 L'annotateur demande la validation de l'inscription.
+
+===S'authentifier===
+ > Intention in Context
+L'annotateur veut s'authentifier sur le site pour accéder aux fonctionnalités.
+
+ > Primary actor
+Annotateur
+ 
+ > Pre condition
+Connexion internet et être inscrit.
+
+ > Scenario principal
+
+1-Entrer son identifiant.
+
+2-Entrer son mot de passe.
+
+3.Le système valide.
+
+ > Extensions
+
+3a-Système ne valide pas.
+
+3a)1- Système affiche "pas valide".
+
+ > Minimum guarantees
+L'annotateur a accès aux fonctionnalités du site sont enregistrés.
+ 
+ > Success guarantees
+L'annotateur a accès au site.
+ 
+ > Trigger
+L'annotateur demande la connexion.
