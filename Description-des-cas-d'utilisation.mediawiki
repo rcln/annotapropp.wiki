@@ -182,3 +182,30 @@ Le texte est annoté automatiquement.
 
  > Trigger
 L'annotateur demande l'annotation automatique du texte.
+
+===Annoter manuelle===
+ > Intention in Context
+L'annotateur veut annoter manuellement le texte.
+
+ > Primary actor
+Annotateur
+
+ > Pre condition
+Avoir choisi un texte.
+
+ > Scenario principal
+1- Annoter un ou plusieurs mots, voire un paragraphe.
+
+2- Enregistrer la modification.
+
+ > Extensions
+1a- Rechercher un mot pour l'annoter.
+ 
+ > Minimum guarantees
+Le texte est au moins affiché.
+
+ > Success guarantees
+L'annotateur a annoté le texte et enregistré.
+ 
+ > Trigger
+L'annotateur demande l'annotation.
