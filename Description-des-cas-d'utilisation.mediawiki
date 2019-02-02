@@ -156,17 +156,29 @@ L'annotateur demande l'enregistrement.
 
 ===Annoter automatique===
  > Intention in Context
+Le système TAL va annoter automatiquement un texte en reconnaissant les différentes entités(nom, pays, etc.).
 
  > Primary actor
+Système TAL(CoreNLP)
 
  > Pre condition
+Avoir un texte à disposition.
 
  > Scenario principal
+1- Reconnaissance des mots et leur entité.
+
+2- Attribution du catégorie correspondant.
 
  > Extensions
+1a- Erreur de reconnaissance.
+
+1a)1- Le système affiche "Veuillez choisir un texte à annoter automatiquement.".
 
  > Minimum guarantees
+En cas d'échec, il y aura au moins l'affichage du texte.
 
  > Success guarantees
+Le texte est annoté automatiquement.
 
  > Trigger
+L'annotateur demande l'annotation automatique du texte.
