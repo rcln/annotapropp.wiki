@@ -124,3 +124,32 @@ L'annotateur a consulté un texte.
 
  > Trigger
 L'annotateur demande la consultation d'un texte.
+
+===Enregistrer un texte===
+ > Intention in Context
+L'annotateur veut enregistrer un texte annoté.
+
+ > Primary actor
+Annotateur
+
+ > Pre condition
+Avoir annoté un ou plusieurs mots.
+
+ > Scenario principal
+1- Cliquer sur le bouton enregistrer.
+
+2- Le système affiche "Votre texte annoté est enregistré.".
+
+ > Extensions
+1a- Erreur d'enregistrement.
+
+1a)1- Le système affiche "Veuillez annoté le texte pour l'enregistrer.".
+ 
+ > Minimum guarantees
+Le texte est au moins annoté.
+ 
+ > Success guarantees
+Le texte annoté est enregistré par l'annotateur.
+
+ > Trigger
+L'annotateur demande l'enregistrement.
