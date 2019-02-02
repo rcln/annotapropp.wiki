@@ -1,6 +1,6 @@
 ===S'inscrire===
 
-====> Intention in Context====
+ > Intention in Context
 L'utilisateur veut s'inscrire sur le site pour accéder aux fonctionnalités.
 
 ====> Primary actor==== 
