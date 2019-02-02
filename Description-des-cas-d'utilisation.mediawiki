@@ -70,15 +70,57 @@ L'annotateur demande la connexion.
 L'annotateur veut importer des textes pdf, docx.
 
  > Primary actor
+Annotateur
 
  > Pre condition
+S'être authentifié.
 
  > Scenario principal
+1- Cliquer sur l'onglet "importer des textes".
+
+2- Accéder au répertoire dans lequel se trouve le fichier texte à sélectionner.
+
+3- Une fois le fichier texte sélectionné, cliquer valider. 
 
  > Extensions
+3a- Validation ne marche pas car le fichier sélectionné n'a pas l'extension attendue.
 
  > Minimum guarantees
+L'annotateur voulant importer un ou plusieurs texte est authentifié.
 
  > Success guarantees
+L'annotateur a importé un texte.
 
  > Trigger
+L'annotateur demande l'importation.
+
+===Consulter un texte===
+ > Intention in Context
+L'annotateur veut consulter un texte.
+
+ > Primary actor
+Annotateur
+
+ > Pre condition
+S'être authentifié.
+
+ > Scenario principal
+1- Cliquer sur l'onglet "consulter un texte".
+
+2- Affichage de la liste des textes pouvant être consultés.
+
+3- Cliquer sur le texte à consulter.
+
+ > Extensions
+2a- La liste est vide.
+
+2a)1- Système affiche "La consultation des textes est vide."
+
+ > Minimum guarantees
+L'annotateur voulant consulter un textes s'est authentifié.
+
+ > Success guarantees
+L'annotateur a consulté un texte.
+
+ > Trigger
+L'annotateur demande la consultation d'un texte.
