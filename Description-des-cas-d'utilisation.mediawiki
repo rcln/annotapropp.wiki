@@ -64,3 +64,21 @@ L'annotateur a accès au site.
  
  > Trigger
 L'annotateur demande la connexion.
+
+===Importer des textes===
+ > Intention in Context
+L'annotateur veut importer des textes pdf, docx.
+
+ > Primary actor
+
+ > Pre condition
+
+ > Scenario principal
+
+ > Extensions
+
+ > Minimum guarantees
+
+ > Success guarantees
+
+ > Trigger
