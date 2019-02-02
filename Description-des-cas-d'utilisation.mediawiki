@@ -10,13 +10,13 @@ Annotateur
 Connexion internet
 
 ====> Scenario principal====
-1. Entrer ses données.
-2. Choisir son mot de passe.
-3. Cliquer sur le bouton valider.
+1. Entrer ses données
+2. Choisir son mot de passe
+3. Cliquer sur le bouton valider
 
 ====> Extensions====
-2a. Système ne valide pas par manque d'un ou plusieurs champs non remplies.
-2a.1. Système affiche "Pas valide. Remplissez tous les champs." 
+2a. Système ne valide pas par manque d'un ou plusieurs champs non remplies
+2a.1. Système affiche "Pas valide. Remplissez tous les champs."
 
 ====> Minimum guarantees====
 Les personnes qui ont accès à l'authentification sont inscrites.
