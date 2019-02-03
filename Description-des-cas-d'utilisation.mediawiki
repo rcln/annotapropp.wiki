@@ -209,3 +209,36 @@ L'annotateur a annoté le texte et enregistré.
  
  > Trigger
 L'annotateur demande l'annotation.
+
+===Choisir catégorie===
+ > Intention in Context
+L'annotateur veut choisir la catégorie associé au mot annoté.
+
+ > Primary actor
+Annotateur
+
+ > Pre condition
+Avoir annoté un ou plusieurs mots.
+
+ > Scenario principal
+1- Cliquer sur le checkbox associé au catégorie.
+
+2- Valider
+
+ > Extensions
+1a- Erreur lors du clique.
+
+1a)1- Le système affiche "Veuillez annoter pour choisir la catégorie.".
+
+2a- Erreur de validation.
+
+2a)1- Le système affiche "Veuillez choisir la catégorie pour valider.".
+
+ > Minimum guarantees
+Réussite dans l'annotation du texte.
+
+ > Success guarantees
+Le choix du catégorie a été effectué.
+
+ > Trigger
+L'annotateur demande la validation du catégorie choisie.
