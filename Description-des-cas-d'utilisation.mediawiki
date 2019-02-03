@@ -242,3 +242,48 @@ Le choix du catégorie a été effectué.
 
  > Trigger
 L'annotateur demande la validation du catégorie choisie.
+
+===Rechercher===
+ > Intention in Context
+L'annotateur veut chercher un ou plusieurs mots(annoté ou non).
+
+ > Primary actor
+Annotateur
+
+ > Pre condition
+Avoir un texte à disposition.
+
+ > Scenario principal
+
+1- Cliquer sur la barre de recherche.
+
+2- Ecrire le ou les mots à rechercher.
+
+ > Extensions
+2a- Le système affiche "vide", si aucun mot.
+
+ > Minimum guarantees
+L'annotateur voulant rechercher un ou plusieurs mots a devant lui un texte.
+
+ > Success guarantees
+L'annotateur a réussi la recherche d'un ou plusieurs mots.
+
+ > Trigger
+L'annotateur demande la recherche d'un ou plusieurs mots.
+
+===Modifier annotation automatique===
+ > Intention in Context
+
+ > Primary actor
+
+ > Pre condition
+
+ > Scenario principal
+
+ > Extensions
+
+ > Minimum guarantees
+
+ > Success guarantees
+
+ > Trigger
