@@ -46,7 +46,7 @@ Les fonctionnalités attendues de l’application sont les suivantes :
 5-mettre en place un système de traitement automatique des langues(TAL) qui va interagir avec notre serveur et permettre l'annotation automatique des textes.
 
 ===III. Contraintes du projet===
- ➢Contraintes en terme de délai 
+ ➢ Contraintes en terme de délai 
 À partir de la livraison du cahier de charge, nous disposons d’environ trois mois pour la réalisation du projet. Le délai semble court pour le projet dédié à 
 l’annotation de texte dans sa globalité, mais il reste quand même suffisant pour se concentrer sur le nécessaire pour sa réalisation. 
 
