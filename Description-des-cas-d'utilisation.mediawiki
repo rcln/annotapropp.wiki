@@ -273,17 +273,33 @@ L'annotateur demande la recherche d'un ou plusieurs mots.
 
 ===Modifier annotation automatique===
  > Intention in Context
+L’annotateur veut modifier un texte  déjà annoté par CoreNLP.
 
  > Primary actor
+L'annotateur
 
  > Pre condition
-
+L’annotateur doit d’abord sélectionner un texte annoté.
+ 
  > Scenario principal
+1- Sélectionner un texte, un paragraphe … déjà annoté.
+
+2- Cliquer sur modifier annotation.
+
+3- Modifier l’annotation. 
+
+4- Cliquer sur enregistrer modification. 
 
  > Extensions
+1a- Le système n'affiche aucun texte sélectionné.
+
+4a- L'enregistrement de la modification n'a pas réussi.
 
  > Minimum guarantees
+L'affichage du texte annoté avant la modification.
 
  > Success guarantees
+Les modifications ont été enregistrés avec succès.
 
  > Trigger
+L'annotateur demande la modification d’un texte déjà annoté automatiquement.
