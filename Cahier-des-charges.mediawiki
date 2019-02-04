@@ -17,7 +17,7 @@ Les fonctionnalités attendues de l’application sont les suivantes :
 
 4-Un onglet FAQ dans lequel sera décrit le fonctionnement du système 
 
-5-visualiser les textes déjà annotés 
+5-Visualiser les textes déjà annotés 
 
 6-enregistrer les textes annotés 
 
@@ -27,7 +27,7 @@ Les fonctionnalités attendues de l’application sont les suivantes :
 
 9-un pied de page avec les auteurs du projet et la mention légale
 
-10-un champ 'créer corpus' permettant de regrouper un ensemble de texte ayant une vision commune:l'annotation 
+10-Un champ 'créer corpus' permettant de regrouper un ensemble de texte ayant une vision commune:l'annotation 
 
 
 
