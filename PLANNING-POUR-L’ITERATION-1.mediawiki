@@ -19,7 +19,7 @@ Créer trois équipes :
 
 '''1.'''	Une équipe I responsable des besoins d’interface (vue.js) : trois personnes : Luxiya, Aissata et Medoune.
 
-'''2.'''	Une équipe G responsable des besoins relatifs au serveur (backend) : quatre personnes: Abdoulaye, Babacar, Aminata.
+'''2.'''	Une équipe G responsable des besoins relatifs au serveur (backend) : quatre personnes: Abdoulaye, Babacar, Aminata, Ibrahim.
 
 '''3.'''	Une équipe F responsable des besoins en annotations automatique : deux personnes: Abdoulaye et Aminata.
  
