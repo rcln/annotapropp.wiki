@@ -33,7 +33,7 @@ Les fonctionnalités attendues de l’application sont les suivantes :
 
 12-La gestion des annotations:lorsque l'utilisateur aura finir de saisir son texte, il aura à sa disposition une certaine catégorie de fonction avec lesquelles il pourra annoter son texte(paragraphe,mot,phrase...).Par exemple si l'utilisateur saisit la phrase suivante suivante:<<Ivan revient chez lui et reçoit un objet magique>>, il aura pour annotation:<<Réception de l'objet magique>>.
 
-13-Exporter les annotations:dans cette section de notre interface, l'utilisateur aura la possibilité de choisir des texte qu'il a déjà annoté et l'exporter au format json.
+13-Exporter les annotations:dans cette section de notre interface, l'utilisateur aura la possibilité de choisir des textes qu'il a déjà annoté et l'exporter au format json.
 
 
 
