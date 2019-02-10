@@ -29,7 +29,11 @@ Les fonctionnalités attendues de l’application sont les suivantes :
 
 10-Un pied de page avec les auteurs du projet et la mention légale
 
-11-Un champ 'créer corpus' permettant de regrouper un ensemble de texte ayant une vision commune:l'annotation 
+11-La gestion des corpus:Un champ 'créer corpus' permettant à l'utilisateur de regrouper un ensemble de texte ayant une vision commune:l'annotation.Il pourra créé un ou plusieurs corpus ou chaque corpus sera constitué de un ou plusieurs textes.L'utilisateur pourra effectué quelques opérations sur ce(s) corpus comme par exemple:la modification, la suppression ou visualiser les corpus créés.
+
+12-La gestion des annotations:lorsque l'utilisateur aura finir de saisir son texte, il aura à sa disposition une certaine catégorie de fonction avec lesquelles il pourra annoter son texte(paragraphe,mot,phrase...).Par exemple si l'utilisateur saisit la phrase suivante suivante:<<Ivan revient chez lui et reçoit un objet magique>>, il aura pour annotation:<<Réception de l'objet magique>>.
+
+13-Exporter les annotations:dans cette section de notre interface, l'utilisateur aura la possibilité de choisir des texte qu'il a déjà annoté et l'exporter au format json.
 
 
 
