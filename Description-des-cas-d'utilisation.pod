@@ -193,6 +193,9 @@ Annotateur
  > Pre condition
 Avoir choisi un texte.
 
+B<Post condition>
+L'annotateur annote le (ou les) mot(s) si la catégorie qu'il veut utiliser pour l'annotation est présent sur l'interface graphique.
+
  > Scenario principal
 1- Annoter un ou plusieurs mots, voire un paragraphe.
 
