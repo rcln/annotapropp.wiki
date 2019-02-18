@@ -165,14 +165,16 @@ Système TAL(CoreNLP)
 Avoir un texte à disposition.
 
  > Scenario principal
-1- Reconnaissance des mots et leur entité.
+1- L'annotateur importe le texte.
 
-2- Attribution du catégorie correspondant.
+2- L'annotateur clique sur le bouton "annoter automatiquement".
+
+3- Le système lui envoie le texte annoté.
 
  > Extensions
-1a- Erreur de reconnaissance.
+3a- Erreur de reconnaissance.
 
-1a)1- Le système affiche "Veuillez choisir un texte à annoter automatiquement.".
+3a)1- Le système affiche "Veuillez choisir un texte à annoter automatiquement.".
 
  > Minimum guarantees
 En cas d'échec, il y aura au moins l'affichage du texte.
