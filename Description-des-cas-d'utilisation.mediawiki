@@ -197,14 +197,28 @@ Avoir choisi un texte.
 L'annotateur annote le (ou les) mot(s) si la catégorie qu'il veut utiliser pour l'annotation est présent sur l'interface graphique.
 
  > Scenario principal
-1- Annoter un ou plusieurs mots, voire un paragraphe.
+1- L'annotateur sélectionne un ou plusieurs mots, voire un paragraphe.
 
-2- Enregistrer la modification.
+2- Il recherche une fonction qui corresponde au(x) mot(s) sélectionné (s).
+
+3- La fonction qu'il cherche est présent sur l'interface graphique.
+
+4- Il choisit la fonction qui lui convient.
+
+5- Le système coloris le ou les mot (s) qui était sélectionné.
+
+6- Il recherche un argument qui corresponde au(x) mot(s) sélectionné (s).
+
+3- L'argument qu'il cherche est présent sur l'interface graphique.
+
+4- Il choisit L'argument qui lui convient.
+
+5- Le système coloris le ou les mot (s) qui était sélectionné.
 
  > Extensions
 1a- Rechercher un mot pour l'annoter.
  
- > Minimum guarantees
+ > Miunimum guarantees
 Le texte est au moins affiché.
 
  > Success guarantees
