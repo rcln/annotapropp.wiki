@@ -15,7 +15,7 @@ Faire un plan de travail basé sur cette liste de livrables et les équipes dés
 Un plan de travail avec le détail de tâches, livrables et responsables par équipe. 
 ===Tâches===
  
-> Créer trois équipes :
+Créer trois équipes :
 
 '''1.'''	Une équipe I responsable des besoins d’interface (vue.js) : trois personnes : Luxiya, Aissata et Medoune.
 
@@ -23,7 +23,7 @@ Un plan de travail avec le détail de tâches, livrables et responsables par éq
 
 '''3.'''	Une équipe F responsable des besoins en annotations automatique : deux personnes: Abdoulaye et Aminata.
  
-> Rédiger un plan de travail composé des sections suivantes : 
+Rédiger un plan de travail composé des sections suivantes : 
 
 '''1.'''	Liste des livrables par équipe.
 
