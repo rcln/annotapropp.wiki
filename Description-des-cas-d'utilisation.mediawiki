@@ -191,7 +191,7 @@ L'annotateur veut annoter manuellement le texte.
 Annotateur
 
  > Pre condition
-Avoir choisi un texte.
+Rechercher un ou plusieurs mots. 
 
  > Post condition
 L'annotateur annote le (ou les) mot(s) si la catégorie qu'il veut utiliser pour l'annotation est présent sur l'interface graphique.
@@ -201,25 +201,25 @@ L'annotateur annote le (ou les) mot(s) si la catégorie qu'il veut utiliser pour
 
 2- Il recherche une fonction qui corresponde au(x) mot(s) sélectionné (s).
 
-3- La fonction qu'il cherche est présent sur l'interface graphique.
+3- La fonction qu'il cherche est présent sur l'interface graphique voir ce lien http://online.fliphtml5.com/ozvx/qmnz/files/large/4.jpg.
 
 4- Il choisit la fonction qui lui convient.
 
-5- Le système coloris le ou les mot (s) qui était sélectionné.
+5- Le système coloris le ou les mot(s) qui était sélectionné.
 
 6- Il recherche un argument qui corresponde au(x) mot(s) sélectionné (s).
 
-3- L'argument qu'il cherche est présent sur l'interface graphique.
+7- L'argument qu'il cherche est présent sur l'interface graphique.
 
-4- Il choisit L'argument qui lui convient.
+8- Il choisit L'argument qui lui convient.
 
-5- Le système coloris le ou les mot (s) qui était sélectionné.
+9- Le système coloris le ou les mot (s) qui était sélectionné.
 
  > Extensions
-1a- Rechercher un mot pour l'annoter.
- 
- > Miunimum guarantees
-Le texte est au moins affiché.
+3a- La fonction qu'il cherche n'est pas présent sur l'interface graphique.
+3a-1- L'annotateur ajoute la fonction qui lui convient.
+7a- L'argument qu'il cherche n'est pas présent sur l'interface graphique.
+7a-1- L'annotateur ajoute l'argument qui lui convient.
 
  > Success guarantees
 L'annotateur a annoté le texte et enregistré.
